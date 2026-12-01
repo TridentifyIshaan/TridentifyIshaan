@@ -233,10 +233,10 @@
 
 | Month | Current Build Track | Shipping Goal |
 |---|---|---|
-| Nov 2026 | Planning, exploration, and backlog shaping | Prepare next build track and align monthly shipping milestones |
+| Dec 2026 | Planning, exploration, and backlog shaping | Prepare next build track and align monthly shipping milestones |
+| Nov 2026 | CRUD_API: backend stability and integration work | Lower latency and improve service reliability under load |
+|  | Polite-Scraper: dataset curation and preprocessing improvements | Harden dataset quality checks for repeatable experiments |
 | Oct 2026 | Planning, exploration, and backlog shaping | Finalize roadmap priorities and reduce execution blockers |
-| Sep 2026 | PyJ-DSA: DSA practice structure and coverage upgrades | Strengthen implementation accuracy on medium-hard sets |
-|  | AIML_BigProjects: model experimentation and iteration | Improve model quality with cleaner evaluation and iteration loops |
 
 <sub> ♻️ Updating this block every month!.</sub>
 <!-- NOW_BUILDING:END -->
